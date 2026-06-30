@@ -191,6 +191,14 @@
         "name": "DomoticzLinky",
         "repository": "https://github.com/guillaumezin/DomoticzLinky"
     },
+    "LuxtronikHeatPumpV2": {
+        "author": "Rouzax",
+        "branch": ["dist"],
+        "description": "Luxtronik-based heat pump controllers (Alpha Innotec and compatible)",
+        "folder": "luxtronikex",
+        "name": "Luxtronik Heat Pump Controller v2",
+        "repository": "https://github.com/Rouzax/luxtronik-domoticz-plugin-v2"
+    },
     "MQTTDiscovery": {
         "author": "emontnemery",
         "branch": "development",
