@@ -231,6 +231,14 @@
         "name": "MoonPhases",
         "repository": "https://github.com/ycahome/MoonPhases"
     },
+    "MyEnergiMonitor": {
+        "author": "Rouzax",
+        "branch": ["dist"],
+        "description": "myenergi zappi and harvi: solar, EV charging, home and grid energy with kWh counters, plus opt-in charger control",
+        "folder": "myenergi",
+        "name": "myenergi Monitor",
+        "repository": "https://github.com/Rouzax/myenergi-domoticz-plugin"
+    },
     "NUT_UPS": {
         "author": "999LV",
         "branch": ["master"],
