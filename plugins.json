@@ -63,6 +63,14 @@
         "name": "domoticz-dts238",
         "repository": "https://github.com/CreasolTech/domoticz-dts238"
     },
+    "DellIdracMonitor": {
+        "author": "Rouzax",
+        "branch": ["dist"],
+        "description": "Dell PowerEdge monitoring via the iDRAC Redfish API: temperatures, fans, power, utilization, storage and health, with opt-in power control",
+        "folder": "dell-idrac",
+        "name": "Dell iDRAC Monitor",
+        "repository": "https://github.com/Rouzax/dell-idrac-domoticz-plugin"
+    },
     "Denon4306": {
         "author": "dnpwwo",
         "branch": ["master"],
